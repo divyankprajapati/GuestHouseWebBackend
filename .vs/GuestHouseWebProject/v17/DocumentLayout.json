@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\controllers\\bedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\controllers\\bedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\model\\entity\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\model\\entity\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\services\\bedservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\services\\bedservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\services\\ibedservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\services\\ibedservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\repository\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\repository\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\mapper\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\services\\bookingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\services\\bookingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\repository\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\repository\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\model\\entity\\bed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\model\\entity\\bed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\services\\ibookingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\services\\ibookingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|c:\\users\\admin\\desktop\\guest house web fullstack\\guesthousewebproject\\guesthousewebproject\\model\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF241E6D-7F8A-4433-BA8F-FF85CFF679A2}|GuestHouseWebProject\\GuestHouseWebProject.csproj|solutionrelative:guesthousewebproject\\model\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IBedServices.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\IBedServices.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Services\\IBedServices.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\IBedServices.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Services\\IBedServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T10:39:13.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BedController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Controllers\\BedController.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Controllers\\BedController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Controllers\\BedController.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Controllers\\BedController.cs",
+              "ViewState": "AgIAAAMAAACAZWZmZmYkwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T08:29:47.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAEoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T07:30:49.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Repository\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Repository\\BookingRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Repository\\BookingRepository.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Repository\\BookingRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T18:48:04.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAowMwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T18:46:18.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Repository\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Repository\\IBookingRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Repository\\IBookingRepository.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Repository\\IBookingRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T18:43:20.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Mapper\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Mapper\\AutoMapperProfile.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Mapper\\AutoMapperProfile.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Mapper\\AutoMapperProfile.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T18:37:16.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingServices.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\BookingServices.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Services\\BookingServices.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\BookingServices.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Services\\BookingServices.cs",
+              "ViewState": "AgIAAFwAAACAMjMzMzMbwHAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T18:35:34.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBookingServices.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\IBookingServices.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Services\\IBookingServices.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\IBookingServices.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Services\\IBookingServices.cs",
+              "ViewState": "AgIAAAwAAACwmZmZmZkywAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T18:35:27.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Bed.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Model\\Entity\\Bed.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Model\\Entity\\Bed.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Model\\Entity\\Bed.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Model\\Entity\\Bed.cs",
+              "ViewState": "AgIAAAUAAAAgMzMzMzMjwAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T17:33:17.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Model\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Model\\Entity\\User.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Model\\Entity\\User.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Model\\Entity\\User.cs",
+              "ViewState": "AgIAAAQAAABAZmZmZmYkwAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T17:25:04.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Model\\Entity\\Booking.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Model\\Entity\\Booking.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Model\\Entity\\Booking.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Model\\Entity\\Booking.cs",
+              "ViewState": "AgIAABAAAADgMjMzM3MmwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T17:23:56.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookingDTO.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\DTOS\\BookingDTO.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\DTOS\\BookingDTO.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\DTOS\\BookingDTO.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\DTOS\\BookingDTO.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAIwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T17:22:12.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BedServices.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\BedServices.cs",
+              "RelativeDocumentMoniker": "GuestHouseWebProject\\Services\\BedServices.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Guest House web Fullstack\\GuestHouseWebProject\\GuestHouseWebProject\\Services\\BedServices.cs",
+              "RelativeToolTip": "GuestHouseWebProject\\Services\\BedServices.cs",
+              "ViewState": "AgIAAAwAAACAMjMzMzMLwDQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T11:08:01.334Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
